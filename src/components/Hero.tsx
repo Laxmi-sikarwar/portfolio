@@ -77,7 +77,7 @@ export default function Hero() {
           <div className="relative mt-4">
             <h1 className="text-5xl md:text-8xl font-black tracking-tighter leading-[0.9] max-w-4xl mx-auto uppercase">
               LAXMI <br />
-              <span className="text-gradient text-4xl md:text-6xl">Full Stack MERN Developer</span>
+              <span className="text-gradient text-4xl md:text-6xl text-gap:3">Full Stack Developer(MERN) </span>
             </h1>
           </div>
 
